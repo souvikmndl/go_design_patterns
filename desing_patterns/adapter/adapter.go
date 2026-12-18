@@ -1,6 +1,8 @@
 package adapter
 
-import "fmt"
+import (
+	"fmt"
+)
 
 /*
 What is Adapter pattern
